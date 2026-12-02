@@ -16,7 +16,7 @@
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"endgame_switch_inst","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_663E106","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_663E106","objectId":{"name":"obg_win_switch","path":"objects/obg_win_switch/obg_win_switch.yy",},"properties":[
+        {"$GMRInstance":"v4","%Name":"inst_663E106","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_663E106","objectId":{"name":"obg_win_switch","path":"objects/obg_win_switch/obg_win_switch.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_stage_switch","path":"objects/obj_stage_switch/obj_stage_switch.yy",},"propertyId":{"name":"room_name","path":"objects/obj_stage_switch/obj_stage_switch.yy",},"resource":{"name":"r_win_screen","path":"rooms/r_win_screen/r_win_screen.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"r_win_screen",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":4.25,"x":332.0,"y":350.0,},
       ],"layers":[],"name":"endgame_switch_inst","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":false,},
