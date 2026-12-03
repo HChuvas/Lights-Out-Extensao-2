@@ -4,11 +4,13 @@
 // consumable: true = gasta 1 de quantity a cada uso
 // destroy_on_consume: true = item é destruído e retirado do inventário quando quantity chega em 0
 // pickup: objeto que aparece no chão quando o item é largado (tecla G)
+// label: nome que aparece na tela quando o item é pego
 // hint: dica que aparece em cima dos slots quando o item está selecionado
 
 global.items = {
 
     flashlight: {
+        label: "Essa luz vai parar eles!",
         pickup: obj_flashlight,
         sprite: spr_flashlight_in,
         consumed_sprite: spr_flashlight_out,
@@ -43,6 +45,7 @@ global.items = {
     },
 
     water_cup: {
+        label: "Isso vai me recuperar!",
         pickup: obj_water_cup,
         sprite: spr_water_cup,
         hint: "[E] Beber",
@@ -64,6 +67,7 @@ global.items = {
     },
 
     pill: {
+        label: "Talvez eles desaparecam se eu tomar isso...",
         pickup: obj_pill,
         sprite: spr_pill,
         hint: "[E] Tomar",
@@ -87,6 +91,7 @@ global.items = {
     },
 
     glue: {
+        label: "Cola escorregadia!",
         pickup: obj_glue,
         sprite: spr_glue,
         hint: "[E] Jogar",
@@ -107,6 +112,7 @@ global.items = {
     },
 
     socks: {
+    label: "Eu consigo correr mais com essas meias!",
     pickup: obj_socks,
     sprite: spr_socks,
     hint: "[E] Usar para correr por 7s",

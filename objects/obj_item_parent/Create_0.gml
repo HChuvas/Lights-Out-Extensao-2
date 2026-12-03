@@ -7,7 +7,11 @@ if (!variable_instance_exists(id, "_dropped")) _dropped = false; // true = larga
 
 interact = function() {
     if (!instance_exists(obj_inventory)) return;
-    if (obj_inventory.inventory.item_add(_name, _quantity, _consumed)) instance_destroy();
+    if (obj_inventory.inventory.item_add(_name, _quantity, _consumed)) {
+        obj_inventory.inventory.msg = global.items[$ _name].label;
+        obj_inventory.inventory.msg_timer = 180; // 2 segundos a 60 fps
+        instance_destroy();
+    }
     else {
         obj_inventory.inventory.msg = "Bolso cheio";
         obj_inventory.inventory.msg_timer = 90;
