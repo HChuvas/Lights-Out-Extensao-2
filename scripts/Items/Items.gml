@@ -10,7 +10,7 @@
 global.items = {
 
     flashlight: {
-        label: "Essa luz vai parar eles!",
+        label: "Vamos ver se eles gostam de um pouco de luz!",
         pickup: obj_flashlight,
         sprite: spr_flashlight_in,
         consumed_sprite: spr_flashlight_out,
@@ -45,7 +45,7 @@ global.items = {
     },
 
     water_cup: {
-        label: "Isso vai me recuperar!",
+        label: "Um pouco de água para recuperar o fôlego...",
         pickup: obj_water_cup,
         sprite: spr_water_cup,
         hint: "[E] Beber",
@@ -67,7 +67,7 @@ global.items = {
     },
 
     pill: {
-        label: "Talvez eles desaparecam se eu tomar isso...",
+        label: "Talvez isso faça as alucinações pararem...",
         pickup: obj_pill,
         sprite: spr_pill,
         hint: "[E] Tomar",
@@ -91,7 +91,7 @@ global.items = {
     },
 
     glue: {
-        label: "Cola escorregadia!",
+        label: "Isso vai atrasar qualquer coisa que vier atrás de mim!",
         pickup: obj_glue,
         sprite: spr_glue,
         hint: "[E] Jogar",
@@ -112,7 +112,7 @@ global.items = {
     },
 
     socks: {
-    label: "Eu consigo correr mais com essas meias!",
+    label: "Com isso nos pés, consigo correr muito mais rápido do que qualquer ouriço!",
     pickup: obj_socks,
     sprite: spr_socks,
     hint: "[E] Usar para correr por 7s",
