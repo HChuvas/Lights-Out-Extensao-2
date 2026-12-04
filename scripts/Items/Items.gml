@@ -67,7 +67,7 @@ global.items = {
     },
 
     pill: {
-        label: "Talvez isso faça as coisas estranhas pararem de me atazanar...",
+        label: "Talvez isso suma com as coisas estranhas, quero que parem de me atazanar...",
         pickup: obj_pill,
         sprite: spr_pill,
         hint: "[E] Tomar",
