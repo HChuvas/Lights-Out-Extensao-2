@@ -1,4 +1,5 @@
 event_inherited();
+normal_obj = obj_normal_spider;   // versão normal (Pílula / Lanterna)
 
 // mask
 mask_index = spr_normal_chaser;

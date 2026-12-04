@@ -1,5 +1,12 @@
+// Lanterna: transforma só no momento em que a luz encosta (precisa sair da luz para pegar de novo)
+if (in_flashlight_cone && !was_lit) transform(FLASHLIGHT_TIME);
+was_lit = in_flashlight_cone;
+
+// Volta a aparecer aos poucos depois da transformação
+if (!is_transformed() && image_alpha < 1) image_alpha = min(1, image_alpha + 1 / 25);
+
 // Congela inimigo caso necessário (ex: Pílula, troca de sala)
-if (global.frozen) {
+if (global.frozen || is_transformed()) {
     image_speed = 0;                 // para a animação
     for (var i = 0; i < 7; i++) {    // pausa todos os alarms
         if (alarm[i] > 0) alarm[i] += 1;
@@ -8,36 +15,6 @@ if (global.frozen) {
 }
 
 image_speed = 1;
-
-if (in_flashlight_cone)
-{
-    apply_flashlight_stun();
-}
-else if (CURRENT_STATE == SPIDER_STATES.STUNNED)
-{
-    STUN_TIMER -= 1;
-
-    if (STUN_TIMER <= 0)
-    {
-        FLASHLIGHT_STUNNED = false;
-        CURRENT_STATE = STATE_BEFORE_STUN;
-        VEL =VEL_BEFORE_STUN  
-
-        reset_alarms();
-        reset_path();
-        change_sprite();
-    }
-}
-
-if (CURRENT_STATE == SPIDER_STATES.STUNNED)
-{
-    image_speed = 0;
-	alarm[3] += 3;
-    
-    return;
-}
-
-
 
 rng = irandom(100);
 state_behavior();

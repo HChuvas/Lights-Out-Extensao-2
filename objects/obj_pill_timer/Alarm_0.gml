@@ -1,2 +1,3 @@
-// Fim do efeito: inimigos voltam a se mexer e aparecem aos poucos
-fading = true;
+// Fim do efeito (cada inimigo volta a aparecer sozinho)
+global.frozen = false;
+instance_destroy();

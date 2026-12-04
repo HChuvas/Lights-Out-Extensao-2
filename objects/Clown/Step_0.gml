@@ -1,5 +1,12 @@
+// Lanterna: transforma só no momento em que a luz encosta (precisa sair da luz para pegar de novo)
+if (in_flashlight_cone && !was_lit) transform(FLASHLIGHT_TIME);
+was_lit = in_flashlight_cone;
+
+// Volta a aparecer aos poucos depois da transformação
+if (!is_transformed() && image_alpha < 1) image_alpha = min(1, image_alpha + 1 / 25);
+
 // Congela inimigo no lugar caso necessário (ex: Pílula, troca de sala)
-if (global.frozen == true) exit;
+if (global.frozen || is_transformed()) exit;
 
 // Checagem inicial
 if (!variable_global_exists("cell") || !variable_global_exists("solid_maps")) exit;
@@ -13,30 +20,10 @@ if (!ready) {
 
 if (hits_wall(x, y) && enemy_unstick()) on_path = false;
 
-// Lanterna atordoa o palhaço
-if (in_flashlight_cone) {
-    apply_flashlight_stun();
-}
-else if (state == CLOWN.STUNNED) {
-    STUN_TIMER--;
-
-    if (STUN_TIMER <= 0) {
-        FLASHLIGHT_STUNNED = false;
-        state = STATE_BEFORE_STUN;
-        idle_timer = 2 * tps;
-    }
-}
-
-if (state == CLOWN.STUNNED) {
-    image_speed = 0;
-    last_x = x;
-    last_y = y;
-    exit;
-}
-
 // Posição no começo do frame para evitar bugs
 last_x = x;
 last_y = y;
+
 
 // Atualizações por frame
 arm_cooldown = max(0, arm_cooldown - 1);

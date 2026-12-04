@@ -1,4 +1,5 @@
 event_inherited(); 
+normal_obj = obj_normal_clow;   // versão normal (Pílula / Lanterna)
 
 // Estados do palhaço
 enum CLOWN { IDLE, PATROL, ARM, FLEE, PLACE, STUNNED }

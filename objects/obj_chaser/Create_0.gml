@@ -1,4 +1,5 @@
 event_inherited();
+normal_obj = obj_normal_chaser;   // versão normal (Pílula / Lanterna)
 
 //vision params
 IDLE_VISION_RANGE = 75;
